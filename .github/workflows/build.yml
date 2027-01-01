@@ -27,9 +27,9 @@ env:
 
 jobs:
   ios:
-    # 一定要 macos-26（Xcode 26 + iOS 26 SDK）：有套件用到 iOS 26 才有的 API，
-    # 編譯期沒有該 SDK 就過不了
-    runs-on: macos-26
+    # 一定要 iOS 27.1 以上的 SDK（Xcode 27.1）：用舊 SDK 編的，iPhone Duo 展開後
+    # App 只會縮在螢幕中間。也有套件要 iOS 26 才有的 API，不能換回更舊的
+    runs-on: xcode-27
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
